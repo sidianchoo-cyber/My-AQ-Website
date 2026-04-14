@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "title": "AQ Technology Services — Electrical, Solar & EV Charging in Malaysia",
+    "description": "Malaysia-based electrical and energy solutions provider specialising in residential and commercial installation, rooftop solar, and EV charger installation. Based in Port Klang, Selangor."
+  },
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "solar": "Solar & EV",
+    "partners": "Partners",
+    "careers": "Careers",
+    "contact": "Contact",
+    "portal": "Customer Portal",
+    "callUs": "Call us",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "Trusted electrical & renewable energy specialists",
+    "title": "Powering Malaysian homes and businesses",
+    "subtitle": "From full electrical installation to rooftop solar and EV charger setup, we deliver safe, efficient, future-ready energy solutions across Selangor and beyond.",
+    "ctaQuote": "Get a free quote",
+    "ctaCall": "Call 016-323 8678",
+    "trustBadge": "SSM Registered · Port Klang, Selangor"
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "Reliable electrical & energy solutions, built on craftsmanship",
+    "body": "AQ Technology Services is a Malaysia-based electrical and energy solutions provider, specialising in residential and commercial installation and renovation projects. Established in Malaysia, we have grown from a small, hands-on operation into a trusted partner for homeowners and businesses.",
+    "body2": "We focus on delivering safe, efficient, and future-ready electrical systems, while continuously adapting to modern industry developments such as renewable energy and EV infrastructure.",
+    "ssm": "SSM Registration",
+    "tin": "Tax ID (TIN)",
+    "location": "Location",
+    "locationValue": "Port Klang, Selangor"
+  },
+  "mission": {
+    "title": "Our mission",
+    "body": "To provide high-quality electrical and energy solutions while building a strong, skilled, and reliable team. We are dedicated to delivering consistent workmanship, maintaining long-term client relationships, and contributing to the future of sustainable energy in Malaysia."
+  },
+  "services": {
+    "eyebrow": "Core services",
+    "title": "Complete electrical installation & renovation",
+    "subtitle": "We serve residential and commercial clients — homes, shop lots, offices, and small industrial projects — ensuring all work meets local safety standards and regulatory requirements.",
+    "items": {
+      "wiring": {
+        "title": "Electrical Installation & Wiring",
+        "desc": "Full wiring systems for new builds and renovations, designed for safety and long-term reliability."
+      },
+      "db": {
+        "title": "Distribution Boards (DB)",
+        "desc": "DB supply, installation, upgrades, and load balancing to match modern appliance demand."
+      },
+      "lighting": {
+        "title": "Lighting & Ceiling Fans",
+        "desc": "Lighting design, switches and sockets, ceiling fans, and decorative fixture installation."
+      },
+      "networking": {
+        "title": "Networking",
+        "desc": "Structured cabling, data points, and Wi-Fi setup for homes and small offices."
+      },
+      "security": {
+        "title": "Alarm & CCTV",
+        "desc": "Alarm systems and CCTV installation to keep your property secure day and night."
+      },
+      "appliance": {
+        "title": "Appliance Setup",
+        "desc": "Safe installation and commissioning of home and commercial appliances."
+      }
+    }
+  },
+  "solar": {
+    "eyebrow": "Renewable energy",
+    "title": "Rooftop solar that pays for itself",
+    "body": "AQ Technology Services provides complete rooftop solar panel installation, inverter setup, and system integration. Our aim is to help clients reduce long-term energy costs while supporting sustainable energy adoption in Malaysia.",
+    "bullets": [
+      "Rooftop solar panel installation",
+      "Inverter sizing and setup",
+      "Grid-tied system integration",
+      "Performance monitoring guidance"
+    ]
+  },
+  "ev": {
+    "eyebrow": "EV charging",
+    "title": "EV charger installation, done right",
+    "body": "We install residential and commercial EV charging solutions, carry out electrical load assessments, and upgrade your incoming supply where needed — so your charger runs safely and efficiently.",
+    "bullets": [
+      "Residential EV chargers",
+      "Commercial & workplace charging",
+      "Electrical load assessments",
+      "System upgrades where required"
+    ]
+  },
+  "partners": {
+    "eyebrow": "Partner with us",
+    "title": "Working with designers & renovators",
+    "body": "We collaborate with professional designers and renovation specialists to integrate electrical systems seamlessly with interior design — ensuring both functionality and aesthetics are achieved. We welcome partnerships with designers and professionals interested in collaborating on future projects.",
+    "cta": "Start a collaboration"
+  },
+  "careers": {
+    "eyebrow": "Careers",
+    "title": "Grow with our team",
+    "body": "We are committed to developing skilled professionals. We actively recruit and train technicians through a structured pathway — starting from foundational skills and progressing through hands-on experience. Advancement is based on practical assessments, and successful progression is rewarded with increased responsibilities and salary growth. Over time, team members have the opportunity to become team leaders, managing projects and guiding others.",
+    "cta": "Apply to join us"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Get in touch",
+    "subtitle": "Tell us about your project. We reply to most enquiries within one business day.",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "How can we help?",
+      "submit": "Send enquiry",
+      "sending": "Sending…",
+      "success": "Thank you! We have received your enquiry and will reply shortly.",
+      "error": "Sorry, something went wrong. Please try again or email us directly."
+    },
+    "info": {
+      "title": "Company info",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "locationValue": "Port Klang, Selangor, Malaysia",
+      "hours": "Business hours",
+      "hoursValue": "Mon–Sat, 9:00 AM – 6:00 PM",
+      "activity": "Business activity",
+      "activityValue": "Electrical Works, Networking, Alarm, CCTV"
+    }
+  },
+  "footer": {
+    "tagline": "Electrical, solar & EV charging specialists based in Port Klang, Selangor.",
+    "rights": "All rights reserved.",
+    "builtIn": "Proudly built in Malaysia."
+  },
+  "portal": {
+    "brand": "Customer Portal",
+    "loginCta": "Sign in",
+    "signupCta": "Create account",
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to view your jobs, invoices, and progress updates.",
+    "signupTitle": "Create your customer account",
+    "signupSubtitle": "Track your project status and pay invoices online.",
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "fullName": "Full name",
+      "phone": "Phone",
+      "language": "Preferred language"
+    },
+    "magicLink": "Email me a sign-in link",
+    "magicSent": "Check your inbox for a sign-in link.",
+    "haveAccount": "Already have an account?",
+    "noAccount": "New here?",
+    "signOut": "Sign out",
+    "dashboard": {
+      "greeting": "Welcome, {name}",
+      "activeJobs": "Active jobs",
+      "outstanding": "Outstanding invoices",
+      "noJobs": "You have no active jobs yet. We will post updates here as your project moves forward.",
+      "noInvoices": "You have no outstanding invoices.",
+      "viewJob": "View job",
+      "viewInvoice": "View invoice"
+    },
+    "job": {
+      "back": "Back to dashboard",
+      "status": "Status",
+      "technician": "Technician",
+      "scheduled": "Scheduled for",
+      "completed": "Completed on",
+      "timeline": "Progress timeline",
+      "photos": "Site photos",
+      "noPhotos": "No photos have been uploaded yet."
+    },
+    "statuses": {
+      "scheduled": "Scheduled",
+      "in_progress": "In progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "invoice": {
+      "back": "Back to dashboard",
+      "amount": "Amount due",
+      "description": "Description",
+      "issued": "Issued on",
+      "paid": "Paid on",
+      "payNow": "Pay now via FPX",
+      "payProcessing": "Redirecting to Billplz…",
+      "statuses": {
+        "draft": "Draft",
+        "sent": "Awaiting payment",
+        "paid": "Paid",
+        "cancelled": "Cancelled"
+      }
+    },
+    "languages": {
+      "en": "English",
+      "ms": "Bahasa Malaysia",
+      "zh": "中文"
+    }
+  }
+}

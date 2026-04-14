@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "title": "AQ Technology Services — Pakar Elektrik, Solar & Pengecas EV di Malaysia",
+    "description": "Penyedia penyelesaian elektrik dan tenaga yang berpangkalan di Malaysia, pakar dalam pemasangan kediaman dan komersial, solar bumbung, serta pemasangan pengecas EV. Berpusat di Port Klang, Selangor."
+  },
+  "nav": {
+    "about": "Tentang Kami",
+    "services": "Perkhidmatan",
+    "solar": "Solar & EV",
+    "partners": "Rakan Kongsi",
+    "careers": "Kerjaya",
+    "contact": "Hubungi",
+    "portal": "Portal Pelanggan",
+    "callUs": "Hubungi kami",
+    "language": "Bahasa"
+  },
+  "hero": {
+    "eyebrow": "Pakar elektrik & tenaga boleh diharap",
+    "title": "Menggerakkan rumah dan perniagaan Malaysia",
+    "subtitle": "Daripada pemasangan elektrik penuh kepada solar bumbung dan pemasangan pengecas EV — kami menawarkan penyelesaian tenaga yang selamat, cekap dan bersedia untuk masa depan di seluruh Selangor dan sekitarnya.",
+    "ctaQuote": "Dapatkan sebut harga percuma",
+    "ctaCall": "Hubungi 016-323 8678",
+    "trustBadge": "Berdaftar SSM · Port Klang, Selangor"
+  },
+  "about": {
+    "eyebrow": "Tentang kami",
+    "title": "Penyelesaian elektrik & tenaga yang boleh diharap, dibina atas ketukangan",
+    "body": "AQ Technology Services ialah penyedia penyelesaian elektrik dan tenaga yang berpangkalan di Malaysia, pakar dalam projek pemasangan dan pengubahsuaian kediaman serta komersial. Bermula sebagai operasi kecil, kami telah berkembang menjadi rakan yang dipercayai oleh pemilik rumah dan perniagaan.",
+    "body2": "Kami menumpukan kepada sistem elektrik yang selamat, cekap dan bersedia untuk masa depan, sambil terus menyesuaikan diri dengan perkembangan industri moden seperti tenaga boleh diperbaharui dan infrastruktur EV.",
+    "ssm": "Pendaftaran SSM",
+    "tin": "Nombor Cukai (TIN)",
+    "location": "Lokasi",
+    "locationValue": "Port Klang, Selangor"
+  },
+  "mission": {
+    "title": "Misi kami",
+    "body": "Menyediakan penyelesaian elektrik dan tenaga berkualiti tinggi sambil membina pasukan yang mahir dan boleh dipercayai. Kami berdedikasi untuk menghasilkan kerja yang konsisten, mengekalkan hubungan jangka panjang dengan pelanggan, dan menyumbang kepada masa depan tenaga mampan di Malaysia."
+  },
+  "services": {
+    "eyebrow": "Perkhidmatan utama",
+    "title": "Pemasangan & pengubahsuaian elektrik lengkap",
+    "subtitle": "Kami melayan pelanggan kediaman dan komersial — rumah, lot kedai, pejabat dan projek perindustrian kecil — memastikan semua kerja memenuhi piawaian keselamatan tempatan dan keperluan pengawalseliaan.",
+    "items": {
+      "wiring": {
+        "title": "Pemasangan & Pendawaian Elektrik",
+        "desc": "Sistem pendawaian lengkap untuk bangunan baharu dan pengubahsuaian, direka untuk keselamatan dan kebolehpercayaan jangka panjang."
+      },
+      "db": {
+        "title": "Papan Agihan (DB)",
+        "desc": "Bekalan DB, pemasangan, naik taraf dan pengimbangan beban untuk memenuhi permintaan peralatan moden."
+      },
+      "lighting": {
+        "title": "Lampu & Kipas Siling",
+        "desc": "Reka bentuk lampu, suis dan soket, kipas siling dan pemasangan lekapan hiasan."
+      },
+      "networking": {
+        "title": "Rangkaian",
+        "desc": "Pendawaian berstruktur, titik data dan persediaan Wi-Fi untuk rumah dan pejabat kecil."
+      },
+      "security": {
+        "title": "Penggera & CCTV",
+        "desc": "Sistem penggera dan pemasangan CCTV untuk memastikan harta anda selamat siang dan malam."
+      },
+      "appliance": {
+        "title": "Pemasangan Peralatan",
+        "desc": "Pemasangan dan pentauliahan yang selamat untuk peralatan rumah dan komersial."
+      }
+    }
+  },
+  "solar": {
+    "eyebrow": "Tenaga boleh diperbaharui",
+    "title": "Solar bumbung yang membayar balik dirinya sendiri",
+    "body": "AQ Technology Services menyediakan pemasangan panel solar bumbung yang lengkap, persediaan penyongsang (inverter), dan integrasi sistem. Matlamat kami adalah membantu pelanggan mengurangkan kos tenaga jangka panjang sambil menyokong penggunaan tenaga mampan di Malaysia.",
+    "bullets": [
+      "Pemasangan panel solar bumbung",
+      "Saiz dan persediaan penyongsang",
+      "Integrasi sistem bersambung grid",
+      "Panduan pemantauan prestasi"
+    ]
+  },
+  "ev": {
+    "eyebrow": "Pengecasan EV",
+    "title": "Pemasangan pengecas EV, dilakukan dengan betul",
+    "body": "Kami memasang penyelesaian pengecasan EV kediaman dan komersial, menjalankan penilaian beban elektrik, dan menaik taraf bekalan masuk anda jika perlu — supaya pengecas anda beroperasi dengan selamat dan cekap.",
+    "bullets": [
+      "Pengecas EV kediaman",
+      "Pengecasan komersial & tempat kerja",
+      "Penilaian beban elektrik",
+      "Naik taraf sistem jika perlu"
+    ]
+  },
+  "partners": {
+    "eyebrow": "Rakan kongsi",
+    "title": "Bekerjasama dengan pereka & pengubahsuai",
+    "body": "Kami bekerjasama dengan pereka profesional dan pakar pengubahsuaian untuk menyepadukan sistem elektrik dengan reka bentuk dalaman — memastikan kedua-dua fungsi dan estetika tercapai. Kami mengalu-alukan kerjasama dengan pereka dan profesional yang berminat berkolaborasi untuk projek masa hadapan.",
+    "cta": "Mula kerjasama"
+  },
+  "careers": {
+    "eyebrow": "Kerjaya",
+    "title": "Membesar bersama pasukan kami",
+    "body": "Kami komited membangunkan profesional yang mahir. Kami mengambil dan melatih juruteknik melalui laluan berstruktur — bermula dari kemahiran asas dan berkembang melalui pengalaman praktikal. Kenaikan berasaskan penilaian praktikal, dan kemajuan yang berjaya diberi ganjaran dengan tanggungjawab yang lebih besar serta kenaikan gaji. Dari semasa ke semasa, ahli pasukan berpeluang menjadi ketua pasukan yang mengurus projek dan membimbing orang lain.",
+    "cta": "Mohon sertai kami"
+  },
+  "contact": {
+    "eyebrow": "Hubungi",
+    "title": "Hubungi kami",
+    "subtitle": "Ceritakan tentang projek anda. Kami biasanya membalas dalam satu hari bekerja.",
+    "form": {
+      "name": "Nama penuh",
+      "email": "E-mel",
+      "phone": "Telefon",
+      "message": "Bagaimana kami boleh membantu?",
+      "submit": "Hantar pertanyaan",
+      "sending": "Menghantar…",
+      "success": "Terima kasih! Kami telah menerima pertanyaan anda dan akan membalas tidak lama lagi.",
+      "error": "Maaf, ada masalah berlaku. Sila cuba lagi atau e-mel kami secara langsung."
+    },
+    "info": {
+      "title": "Maklumat syarikat",
+      "email": "E-mel",
+      "phone": "Telefon",
+      "location": "Lokasi",
+      "locationValue": "Port Klang, Selangor, Malaysia",
+      "hours": "Waktu operasi",
+      "hoursValue": "Isnin–Sabtu, 9:00 pagi – 6:00 petang",
+      "activity": "Aktiviti perniagaan",
+      "activityValue": "Kerja Elektrik, Rangkaian, Penggera, CCTV"
+    }
+  },
+  "footer": {
+    "tagline": "Pakar elektrik, solar & pengecas EV di Port Klang, Selangor.",
+    "rights": "Hak cipta terpelihara.",
+    "builtIn": "Dibangunkan di Malaysia."
+  },
+  "portal": {
+    "brand": "Portal Pelanggan",
+    "loginCta": "Log masuk",
+    "signupCta": "Daftar akaun",
+    "loginTitle": "Selamat kembali",
+    "loginSubtitle": "Log masuk untuk melihat kerja, invois dan kemas kini kemajuan anda.",
+    "signupTitle": "Daftar akaun pelanggan",
+    "signupSubtitle": "Jejak status projek anda dan bayar invois dalam talian.",
+    "fields": {
+      "email": "E-mel",
+      "password": "Kata laluan",
+      "fullName": "Nama penuh",
+      "phone": "Telefon",
+      "language": "Bahasa pilihan"
+    },
+    "magicLink": "Hantar pautan log masuk ke e-mel saya",
+    "magicSent": "Semak peti masuk anda untuk pautan log masuk.",
+    "haveAccount": "Sudah ada akaun?",
+    "noAccount": "Baru di sini?",
+    "signOut": "Log keluar",
+    "dashboard": {
+      "greeting": "Selamat datang, {name}",
+      "activeJobs": "Kerja aktif",
+      "outstanding": "Invois tertunggak",
+      "noJobs": "Anda belum mempunyai kerja aktif. Kami akan kemas kini di sini apabila projek anda dimulakan.",
+      "noInvoices": "Tiada invois tertunggak.",
+      "viewJob": "Lihat kerja",
+      "viewInvoice": "Lihat invois"
+    },
+    "job": {
+      "back": "Kembali ke papan pemuka",
+      "status": "Status",
+      "technician": "Juruteknik",
+      "scheduled": "Dijadualkan pada",
+      "completed": "Selesai pada",
+      "timeline": "Garis masa kemajuan",
+      "photos": "Foto tapak",
+      "noPhotos": "Belum ada foto dimuat naik."
+    },
+    "statuses": {
+      "scheduled": "Dijadualkan",
+      "in_progress": "Sedang dijalankan",
+      "completed": "Selesai",
+      "cancelled": "Dibatalkan"
+    },
+    "invoice": {
+      "back": "Kembali ke papan pemuka",
+      "amount": "Jumlah perlu dibayar",
+      "description": "Keterangan",
+      "issued": "Dikeluarkan pada",
+      "paid": "Dibayar pada",
+      "payNow": "Bayar sekarang melalui FPX",
+      "payProcessing": "Mengalih ke Billplz…",
+      "statuses": {
+        "draft": "Draf",
+        "sent": "Menunggu pembayaran",
+        "paid": "Dibayar",
+        "cancelled": "Dibatalkan"
+      }
+    },
+    "languages": {
+      "en": "English",
+      "ms": "Bahasa Malaysia",
+      "zh": "中文"
+    }
+  }
+}
